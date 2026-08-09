@@ -15,11 +15,7 @@ Clear Button — Provides a button to quickly clear the current text.
 Reusable UserControl — The functionality is packaged into a UserControl
 so it can be reused across different fields and applications.
 
-Technologies
-C#
-WPF
-XAML
-.NET
+Technologies: C#, WPF, XAML, .NET
 
 How It Works
 The UserControl monitors the contents of the TextBox and updates the placeholder visibility based on whether the field contains text.
