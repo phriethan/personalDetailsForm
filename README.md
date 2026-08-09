@@ -23,19 +23,6 @@ XAML
 
 How It Works
 The UserControl monitors the contents of the TextBox and updates the placeholder visibility based on whether the field contains text.
-TextBox is empty
-       ↓
-Placeholder displayed
-       ↓
-User starts typing
-       ↓
-Placeholder fades away
-       ↓
-User clears text
-       ↓
-Placeholder appears again
-
-The clear button resets the TextBox, allowing the placeholder text to automatically return.
 
 Purpose
 This project was created as a small WPF learning exercise to practice:
